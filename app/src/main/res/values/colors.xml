@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="parchment_bg">#F6F1E7</color>
+    <color name="walnut_bg">#171411</color>
+    <color name="ink_light">#191612</color>
+    <color name="brass_light">#8A5A12</color>
+    <color name="paper_light">#FDFAF4</color>
+</resources>

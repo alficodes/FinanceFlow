@@ -1,0 +1,285 @@
+<resources>
+    <string name="app_name">Finance Flow</string>
+    <string name="offline_status_pill">Offline · On this device</string>
+    <string name="user_entered_records">User-entered records</string>
+    <string name="sample_record_badge">Sample</string>
+    <string name="honest_disclaimer">Based only on records you entered. Not financial advice.</string>
+    <string name="sample_banner_text">Sample records are currently loaded. They are marked and can be removed in Settings.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_budgets">Budgets</string>
+    <string name="nav_summary">Summary</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Top bar & theme -->
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_income_arrow">Income</string>
+    <string name="cd_expense_arrow">Expense</string>
+    <string name="cd_add_entry">Add entry</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_clear_filter">Remove filter</string>
+    <string name="cd_sort">Sort transactions</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Actions -->
+    <string name="action_add_entry">Add entry</string>
+    <string name="action_add_first_entry">Add your first entry</string>
+    <string name="action_save_entry">Save entry</string>
+    <string name="action_update_entry">Update entry</string>
+    <string name="action_delete_entry">Delete entry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="action_clear_filters">Clear filters</string>
+    <string name="action_view_all">View all →</string>
+    <string name="action_add_budget">Add budget</string>
+    <string name="action_edit_budget">Edit limit</string>
+    <string name="action_add_category_budget">Add category budget</string>
+    <string name="action_add_category">Add category</string>
+    <string name="action_copy_last_month">Copy budget from last month</string>
+    <string name="action_replace">Replace</string>
+    <string name="action_move_and_delete">Move &amp; delete</string>
+    <string name="action_remove_sample">Remove</string>
+    <string name="action_try_now">Open →</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_eyebrow">PERSONAL LEDGER</string>
+    <string name="dashboard_headline">Where your money goes, in plain sight.</string>
+    <string name="dashboard_subtitle">Your income, spending and budgets from the records you enter.</string>
+    <string name="dashboard_total_income">TOTAL INCOME</string>
+    <string name="dashboard_total_expenses">TOTAL EXPENSES</string>
+    <string name="dashboard_net_balance">NET BALANCE</string>
+    <string name="dashboard_budget_eyebrow">MONTHLY BUDGET</string>
+    <string name="dashboard_no_budget">No budget set for this month.</string>
+    <string name="dashboard_budget_on_track">ON TRACK</string>
+    <string name="dashboard_budget_near_limit">NEAR LIMIT</string>
+    <string name="dashboard_budget_over_by">OVER BUDGET BY %1$s</string>
+    <string name="dashboard_budget_limit_label">Limit</string>
+    <string name="dashboard_budget_spent_label">Spent</string>
+    <string name="dashboard_budget_remaining_label">Remaining</string>
+    <string name="dashboard_budget_over_label">Over by</string>
+    <string name="dashboard_trend_title">Monthly trend</string>
+    <string name="dashboard_trend_subtitle">Income and expenses for the last 6 months. Months with no records count as zero.</string>
+    <string name="dashboard_trend_legend_income">Income</string>
+    <string name="dashboard_trend_legend_expense">Expenses</string>
+    <string name="dashboard_trend_tap_hint">Tap a month bar group to view exact figures.</string>
+    <string name="dashboard_recent_eyebrow">RECENT LEDGER</string>
+    <string name="dashboard_recent_title">Recent transactions</string>
+    <string name="dashboard_empty_eyebrow">EMPTY LEDGER</string>
+    <string name="dashboard_empty_title">Nothing recorded yet.</string>
+    <string name="dashboard_empty_body">No income or expenses are stored in this ledger yet. Add your first entry to see totals, budgets and trends.</string>
+    <string name="dashboard_empty_bullet_1">Every figure is calculated solely from entries you record.</string>
+    <string name="dashboard_empty_bullet_2">Data stays offline in a local database on this device.</string>
+    <string name="dashboard_empty_bullet_3">Edit, filter or remove any record whenever you need.</string>
+    <string name="dashboard_no_records_month">No entries recorded in %1$s.</string>
+    <string name="dashboard_tip_budget_label">BUDGETING</string>
+    <string name="dashboard_tip_budget_body">Set a monthly spending limit or per-category caps to track remaining room as you record expenses.</string>
+    <string name="dashboard_tip_budget_cta">Set a budget →</string>
+    <string name="dashboard_tip_sample_label">OPTIONAL PREVIEW</string>
+    <string name="dashboard_tip_sample_body">Want to explore the charts first? Load sample records from Settings and clear them anytime.</string>
+    <string name="dashboard_tip_sample_cta">Go to Settings →</string>
+
+    <!-- Add / Edit Entry -->
+    <string name="entry_new_title">New entry</string>
+    <string name="entry_edit_title">Edit entry</string>
+    <string name="entry_step_1">Type</string>
+    <string name="entry_step_2">Details</string>
+    <string name="entry_step_3">Review</string>
+    <string name="entry_type_income">Income</string>
+    <string name="entry_type_expense">Expense</string>
+    <string name="entry_amount_label">AMOUNT</string>
+    <string name="entry_amount_placeholder">0.00</string>
+    <string name="entry_category_label">CATEGORY</string>
+    <string name="entry_date_label">DATE</string>
+    <string name="entry_note_label">NOTE (OPTIONAL)</string>
+    <string name="entry_note_placeholder">Add context for this record</string>
+    <string name="entry_note_counter">%1$d / %2$d</string>
+    <string name="entry_review_label">REVIEW</string>
+    <string name="entry_review_hint">Saved locally on this device as a user-entered record.</string>
+    <string name="error_amount_invalid">Enter an amount greater than 0</string>
+    <string name="error_amount_decimals">Use at most 2 decimal places</string>
+    <string name="error_amount_too_large">Amount exceeds supported limit</string>
+    <string name="error_category_required">Select a category</string>
+    <string name="error_date_future">Date cannot be in the future</string>
+    <string name="error_note_length">Note cannot exceed %1$d characters</string>
+    <string name="dialog_delete_tx_title">Delete this transaction?</string>
+    <string name="dialog_delete_tx_body">Delete this transaction? This cannot be undone.</string>
+
+    <!-- Transactions -->
+    <string name="tx_title">Transactions</string>
+    <string name="tx_count_summary">%1$d %2$s shown · %3$s total</string>
+    <string name="tx_record_singular">record</string>
+    <string name="tx_record_plural">records</string>
+    <string name="tx_tab_all">All</string>
+    <string name="tx_tab_income">Income</string>
+    <string name="tx_tab_expenses">Expenses</string>
+    <string name="tx_filters_button">Filters</string>
+    <string name="tx_sort_newest">Newest first</string>
+    <string name="tx_sort_oldest">Oldest first</string>
+    <string name="tx_sort_highest">Highest amount</string>
+    <string name="tx_sort_lowest">Lowest amount</string>
+    <string name="tx_empty_no_data_title">Nothing recorded yet</string>
+    <string name="tx_empty_no_data_body">No income or expense records exist yet. Add your first entry to build your ledger.</string>
+    <string name="tx_empty_filtered_title">No records match these filters.</string>
+    <string name="tx_empty_filtered_body">Try widening the date range, clearing selected categories, or adjusting amount bounds.</string>
+    <string name="tx_empty_income_title">No income recorded yet.</string>
+    <string name="tx_empty_income_body">Add your first income entry to see income records and totals.</string>
+    <string name="tx_empty_expense_title">No expenses recorded yet.</string>
+    <string name="tx_empty_expense_body">Add your first expense entry to see spending records and totals.</string>
+    <string name="filter_sheet_title">Filter transactions</string>
+    <string name="filter_date_range">DATE RANGE</string>
+    <string name="filter_preset_all">All dates</string>
+    <string name="filter_preset_this_month">This month</string>
+    <string name="filter_preset_last_month">Last month</string>
+    <string name="filter_preset_last_3_months">Last 3 months</string>
+    <string name="filter_preset_this_year">This year</string>
+    <string name="filter_preset_custom">Custom range</string>
+    <string name="filter_from_date">From</string>
+    <string name="filter_to_date">To</string>
+    <string name="filter_categories">CATEGORIES</string>
+    <string name="filter_amount_range">AMOUNT RANGE (OPTIONAL)</string>
+    <string name="filter_min_amount">Min amount</string>
+    <string name="filter_max_amount">Max amount</string>
+    <string name="filter_error_range">Min amount cannot exceed max amount</string>
+    <string name="filter_error_date_order">Start date must be on or before end date</string>
+    <string name="date_today">Today</string>
+    <string name="date_yesterday">Yesterday</string>
+
+    <!-- Budgets -->
+    <string name="budgets_title">Budgets</string>
+    <string name="budgets_subtitle">Budgets use only expense records from the selected month.</string>
+    <string name="budgets_formula_helper">Remaining = limit − expenses recorded in this month.</string>
+    <string name="budgets_overall_eyebrow">OVERALL MONTHLY BUDGET</string>
+    <string name="budgets_used_percent">%1$s%% used</string>
+    <string name="budgets_category_section">Category budgets</string>
+    <string name="budgets_category_eyebrow">PER-CATEGORY CAPS</string>
+    <string name="budgets_unbudgeted_section">Unbudgeted spending</string>
+    <string name="budgets_unbudgeted_subtitle">Expense categories with records this month and no assigned cap.</string>
+    <string name="budgets_empty_title">No budgets set for %1$s</string>
+    <string name="budgets_empty_body">Create an overall monthly spending limit, per-category caps, or copy your plan from the previous month.</string>
+    <string name="budgets_dialog_overall_title">Monthly spending limit</string>
+    <string name="budgets_dialog_category_title">Category budget</string>
+    <string name="budgets_dialog_category_edit_title">Edit category budget</string>
+    <string name="budgets_above_overall_warning">This category limit is above your monthly budget.</string>
+    <string name="budgets_no_last_month">No budget found for %1$s.</string>
+    <string name="budgets_copied_message">Copied budget from %1$s.</string>
+    <string name="budgets_copy_overwrite_title">Replace existing budget?</string>
+    <string name="budgets_copy_overwrite_body">%1$s already has a budget. Copying from %2$s will replace the existing limits for this month.</string>
+    <string name="budgets_delete_overall_title">Delete monthly budget?</string>
+    <string name="budgets_delete_overall_body">Remove the overall spending limit for %1$s? Your expense records will remain unchanged.</string>
+    <string name="budgets_delete_category_title">Delete category budget?</string>
+    <string name="budgets_delete_category_body">Remove the %1$s budget for %2$s? Your expense records will remain unchanged.</string>
+    <string name="budgets_all_categories_assigned">All expense categories already have a budget for this month.</string>
+    <string name="budgets_delete_overall_action">Remove limit</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Summary</string>
+    <string name="summary_eyebrow">CATEGORY BREAKDOWN</string>
+    <string name="summary_subtitle">Share of recorded entries grouped by category.</string>
+    <string name="summary_all_time">All time</string>
+    <string name="summary_total_expenses">Total expenses</string>
+    <string name="summary_total_income">Total income</string>
+    <string name="summary_entries_singular">%1$d entry</string>
+    <string name="summary_entries_plural">%1$d entries</string>
+    <string name="summary_tap_category_hint">Tap a category to inspect its records in Transactions.</string>
+    <string name="summary_empty_expense_title">No expenses recorded for this period.</string>
+    <string name="summary_empty_income_title">No income recorded for this period.</string>
+    <string name="summary_empty_body">Add entries to see the category breakdown and percentage share.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_eyebrow">PREFERENCES &amp; LEDGER</string>
+    <string name="settings_section_display">DISPLAY</string>
+    <string name="settings_section_currency">CURRENCY</string>
+    <string name="settings_active_currency_label">Active currency</string>
+    <string name="settings_currency_label">Currency symbol</string>
+    <string name="settings_currency_subtitle">Used when displaying user-entered amounts.</string>
+    <string name="settings_currency_mode_convert">Convert currency</string>
+    <string name="settings_currency_mode_change">Change currency</string>
+    <string name="settings_currency_convert_desc">Converts all stored transactions and budgets using the exchange rate.</string>
+    <string name="settings_currency_change_desc">Changes only the currency unit and symbol. Stored numbers stay unchanged.</string>
+    <string name="settings_currency_target_label">TARGET CURRENCY</string>
+    <string name="settings_currency_pick_different">Select a different currency above to convert or change units.</string>
+    <string name="settings_exchange_rate_label">EXCHANGE RATE</string>
+    <string name="settings_reset_rate">Reset rate</string>
+    <string name="settings_rate_equation">1 %1$s =</string>
+    <string name="settings_rate_error">Enter a valid rate greater than 0</string>
+    <string name="settings_rate_decimals_error">Enter a rate with up to 3 decimal places</string>
+    <string name="settings_rate_example">Example: %1$s → %2$s</string>
+    <string name="settings_rate_offline_note">Approximate offline reference rates (max 3 decimals). You can edit the rate before converting.</string>
+    <string name="settings_convert_button">Convert to %1$s</string>
+    <string name="settings_change_unit_button">Change unit to %1$s</string>
+    <string name="settings_change_unit_preview">Only the symbol changes from %1$s to %2$s. No values convert (%3$s becomes %4$s).</string>
+    <string name="settings_convert_confirm_title">Convert ledger to %1$s?</string>
+    <string name="settings_convert_confirm_body">Converts %1$d transactions and %2$d budgets from %3$s to %4$s at rate 1 %5$s = %6$s %7$s. Your base currency will switch to %4$s.</string>
+    <string name="settings_convert_confirm_empty">No records are stored yet. Your active currency will switch to %1$s.</string>
+    <string name="settings_convert_confirm_action">Convert now</string>
+    <string name="settings_converted_msg">Converted %1$d transactions and %2$d budgets to %3$s.</string>
+    <string name="settings_unit_changed_msg">Currency unit changed to %1$s. Stored amounts were not converted.</string>
+    <string name="entry_currency_label">CURRENCY</string>
+    <string name="entry_currency_will_save">Saves as ≈ %1$s in your ledger currency</string>
+    <string name="entry_currency_offline_hint">Approximate offline rate. Converted so totals and budgets stay accurate.</string>
+    <string name="entry_entered_as">Entered as %1$s</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_week_start_label">First day of week</string>
+    <string name="settings_monday">Monday</string>
+    <string name="settings_sunday">Sunday</string>
+    <string name="settings_month_format_label">Month label format</string>
+    <string name="settings_month_full">December 2026</string>
+    <string name="settings_month_short">Dec 2026</string>
+    <string name="settings_section_categories">CATEGORIES</string>
+    <string name="settings_categories_subtitle">Add, rename or remove custom categories. Default categories are preserved.</string>
+    <string name="settings_manage_categories">Manage categories</string>
+    <string name="settings_custom_tag">Custom</string>
+    <string name="settings_default_tag">Default</string>
+    <string name="settings_section_data">DATA</string>
+    <string name="settings_load_demo">Load sample data</string>
+    <string name="settings_load_demo_subtitle">Insert sample transactions and budgets for testing charts and summaries.</string>
+    <string name="settings_remove_demo">Remove sample data</string>
+    <string name="settings_remove_demo_subtitle">Deletes only sample records and keeps everything you entered.</string>
+    <string name="settings_demo_loaded_msg">Sample data loaded.</string>
+    <string name="settings_demo_removed_msg">Sample data removed.</string>
+    <string name="dev_tools_eyebrow">DEVELOPER</string>
+    <string name="dev_tools_title">Developer tools</string>
+    <string name="settings_clear_all">Clear all data</string>
+    <string name="settings_clear_all_subtitle">Permanently erase all transactions, budgets and custom categories on this device.</string>
+    <string name="settings_cleared_msg">All records, budgets and custom categories were cleared.</string>
+    <string name="settings_section_about">ABOUT</string>
+    <string name="settings_about_body">Finance Flow shows only the records you enter. It is not financial advice.</string>
+    <string name="settings_about_storage">Storage: Local database on this device. No account, no cloud sync, no network calls.</string>
+    <string name="settings_about_version">Version %1$s</string>
+
+    <!-- Category dialogs -->
+    <string name="category_dialog_add_title">New category</string>
+    <string name="category_dialog_edit_title">Rename category</string>
+    <string name="category_name_label">NAME</string>
+    <string name="category_color_label">COLOR</string>
+    <string name="category_icon_label">ICON</string>
+    <string name="category_error_empty">Enter a category name</string>
+    <string name="category_error_duplicate">A category with this name already exists</string>
+    <string name="category_delete_title">Delete category?</string>
+    <string name="category_delete_body">Remove \"%1$s\"? It has no transactions assigned.</string>
+    <string name="category_in_use_title">Category is in use</string>
+    <string name="category_in_use_body">\"%1$s\" is used by %2$d %3$s. Move those records to another category before deleting.</string>
+    <string name="category_in_use_no_target">No other category of this type is available to move those records into.</string>
+    <string name="category_move_to_label">MOVE RECORDS TO</string>
+
+    <!-- Clear all double confirmation -->
+    <string name="clear_all_step1_title">Clear all local data?</string>
+    <string name="clear_all_step1_body">This will permanently erase every transaction, monthly budget, category budget and custom category stored on this device.</string>
+    <string name="clear_all_step1_confirm">Continue</string>
+    <string name="clear_all_step2_title">Final confirmation</string>
+    <string name="clear_all_step2_body">This action cannot be undone. Are you sure you want to wipe the entire FinanceFlow ledger?</string>
+    <string name="clear_all_step2_confirm">Erase everything</string>
+</resources>

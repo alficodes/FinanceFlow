@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Inflow pillar: warm archival ivory, angled rising crown -->
+    <path
+        android:fillColor="#F5EFE3"
+        android:pathData="M35.3,72.7 L35.3,44.65 L48.9,33.6 L48.9,72.7 Z" />
+
+    <!-- Outflow pillar: antique brass gold, opposing descending bevel -->
+    <path
+        android:fillColor="#D4AF6A"
+        android:pathData="M59.1,35.3 L72.7,35.3 L72.7,63.35 L59.1,74.4 Z" />
+</vector>
